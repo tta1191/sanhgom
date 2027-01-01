@@ -1,0 +1,29 @@
+  <a class="skip-link" href="#main">Bỏ qua tới nội dung chính</a>
+
+  <!-- ===== Sidebar (desktop) / top bar (mobile) ===== -->
+  <header class="sidebar" id="top">
+    <a class="brand" href="/" aria-label="Sành Gốm Bát Tràng – Trang chủ">
+      <picture>
+        <source media="(max-width: 860px)" srcset="/assets/logo/dau-trang-ngang.png" width="420" height="131">
+        <img src="/assets/logo/dau-trang.png" width="320" height="211" alt="Sành Gốm">
+      </picture>
+    </a>
+
+    <nav class="side-nav" id="sideNav" aria-label="Điều hướng chính">
+      <ul>
+{{NAV}}
+      </ul>
+    </nav>
+
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Mở giỏ tư vấn" aria-controls="cartDrawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+      <span class="cart-label">Giỏ hàng</span>
+    </button>
+
+    <p class="side-phone">Gọi xưởng<a href="tel:0979788069">097 978 80 69</a></p>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="sideNav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>

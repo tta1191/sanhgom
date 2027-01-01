@@ -1,0 +1,13 @@
+# Ảnh và video gốc ở thư mục ngoài cùng: rất nặng, sao lưu riêng (Google Drive / ổ cứng)
+/*.jpg
+/*.jpeg
+/*.png
+/*.mp4
+/*.mov
+
+# Cài đặt riêng của máy này
+.claude/settings.local.json
+
+# File rác của Windows
+Thumbs.db
+desktop.ini

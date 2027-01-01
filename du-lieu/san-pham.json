@@ -1,0 +1,914 @@
+{
+  "danhMuc": [
+    {
+      "id": "bo-am-chen",
+      "ten": "Bộ ấm chén",
+      "tenNgan": "Ấm chén",
+      "anh": "assets/img/danh-muc-bo-am-chen.jpg",
+      "moTa": "Bộ ấm trà nhỏ kèm chén và đĩa lót cho bàn trà hằng ngày, nhiều dáng ấm và họa tiết: phong cảnh, trúc lâm thất hiền, hoa đào, men hỏa biến."
+    },
+    {
+      "id": "am-tich",
+      "ten": "Ấm tích pha trà xanh",
+      "tenNgan": "Ấm tích",
+      "anh": "assets/img/danh-muc-am-tich-quai-dong.jpg",
+      "moTa": "Ấm tích dáng trụ cỡ lớn, có quai xách, hợp hãm trà xanh cho cả nhà. Có bộ kèm khay tròn hoặc giỏ ủ giữ ấm."
+    },
+    {
+      "id": "am-chen-kem-hu-tra",
+      "ten": "Bộ ấm chén kèm hũ trà",
+      "tenNgan": "Kèm hũ trà",
+      "anh": "assets/img/danh-muc-hu-tra-ve-tay.jpg",
+      "moTa": "Bộ ấm chén đi cùng hũ đựng trà đồng bộ họa tiết, gọn gàng trên khay và phù hợp làm quà tặng."
+    },
+    {
+      "id": "bo-tra-du-phu-kien",
+      "ten": "Bộ trà đủ phụ kiện",
+      "tenNgan": "Đủ phụ kiện",
+      "anh": "assets/img/danh-muc-bo-tra-du-phu-kien.jpg",
+      "moTa": "Trọn bộ bàn trà đồng bộ: ấm chén, hũ trà, chuyên trà, ống tăm, gạt tàn, có bộ kèm điếu bát."
+    }
+  ],
+
+  "sanPham": [
+    {
+      "id": "p1",
+      "ma": "SG01",
+      "slug": "bo-am-tich-de-va-hoa-mai",
+      "ten": "Bộ ấm tích dê và hoa mai",
+      "danhMuc": "am-tich",
+      "hoaTiet": "Dê và hoa mai",
+      "giaTu": 1250000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Ấm tích dáng trụ vẽ dê dưới gốc mai, mặt sau là cảnh núi non. Quai xách kim loại, kèm 6 chén cao và đĩa lót.",
+      "moTa": [
+        "Một mặt ấm là đàn dê dưới gốc mai cổ thụ, mặt kia là cảnh núi và chim bay. Chén và đĩa lót cùng họa tiết cành mai.",
+        "Dáng ấm cao, lòng rộng, hợp hãm trà xanh cho nhiều người uống."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Ấm tích pha trà xanh"],
+        ["Họa tiết", "Dê và hoa mai"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-tich-de-va-hoa-mai-1.jpg", "alt": "Bộ ấm tích dê và hoa mai, trọn bộ ấm, chén và đĩa" },
+        { "file": "bo-am-tich-de-va-hoa-mai-2.jpg", "alt": "Bộ ấm tích dê và hoa mai, cận cảnh họa tiết dê" },
+        { "file": "bo-am-tich-de-va-hoa-mai-3.jpg", "alt": "Bộ ấm tích dê và hoa mai, mặt trước ấm" },
+        { "file": "bo-am-tich-de-va-hoa-mai-4.jpg", "alt": "Bộ ấm tích dê và hoa mai, mặt sau vẽ núi non" },
+        { "file": "bo-am-tich-de-va-hoa-mai-5.jpg", "alt": "Bộ ấm tích dê và hoa mai, cầm tay" },
+        { "file": "bo-am-tich-de-va-hoa-mai-6.jpg", "alt": "Bộ ấm tích dê và hoa mai, bày cùng 6 chén" },
+        { "file": "bo-am-tich-de-va-hoa-mai-7.jpg", "alt": "Bộ ấm tích dê và hoa mai, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p9",
+      "ma": "SG09",
+      "slug": "bo-am-tich-de-kem-gio-u",
+      "ten": "Bộ ấm tích dê kèm giỏ ủ",
+      "danhMuc": "am-tich",
+      "hoaTiet": "Dê và hoa mai",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Bộ ấm tích dê và hoa mai đi cùng giỏ ủ có nắp, lót vải hoa văn, giúp trà nóng lâu hơn.",
+      "moTa": [
+        "Giỏ ủ dáng tròn vân gỗ, bên trong lót đệm vải ôm vừa thân ấm. Hãm trà xong đặt cả ấm vào giỏ, đậy nắp để giữ nóng.",
+        "Hợp gia đình uống trà xanh cả ngày hoặc nhà hay có khách."
+      ],
+      "boGom": ["1 ấm tích", "6 chén", "6 đĩa lót", "1 giỏ ủ có nắp"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Ấm tích pha trà xanh"],
+        ["Họa tiết", "Dê và hoa mai"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-tich-de-kem-gio-u-1.jpg", "alt": "Bộ ấm tích dê kèm giỏ ủ, trọn bộ kèm giỏ ủ" },
+        { "file": "bo-am-tich-de-kem-gio-u-2.jpg", "alt": "Bộ ấm tích dê kèm giỏ ủ, nhìn từ trên" },
+        { "file": "bo-am-tich-de-kem-gio-u-3.jpg", "alt": "Bộ ấm tích dê kèm giỏ ủ, đặt ấm vào giỏ ủ" },
+        { "file": "bo-am-tich-de-kem-gio-u-4.jpg", "alt": "Bộ ấm tích dê kèm giỏ ủ, ấm nằm gọn trong giỏ" },
+        { "file": "bo-am-tich-de-kem-gio-u-5.jpg", "alt": "Bộ ấm tích dê kèm giỏ ủ, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p10",
+      "ma": "SG10",
+      "slug": "bo-am-tich-phong-canh-chen-cao",
+      "ten": "Bộ ấm tích phong cảnh chén cao",
+      "danhMuc": "am-tich",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Ấm tích men vàng ngà vẽ núi, cây và nhịp cầu, kèm 6 chén cao và đĩa lót cùng họa tiết.",
+      "moTa": [
+        "Nền men vàng ngà ấm áp, họa tiết núi non và cây cổ thụ chạy quanh thân ấm và chén.",
+        "Chén dáng cao, lòng sâu, giữ trà nóng lâu và dễ cầm."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Ấm tích pha trà xanh"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men vàng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-tich-phong-canh-chen-cao-1.jpg", "alt": "Bộ ấm tích phong cảnh chén cao, trọn bộ ấm, chén và đĩa" },
+        { "file": "bo-am-tich-phong-canh-chen-cao-2.jpg", "alt": "Bộ ấm tích phong cảnh chén cao, bày trên khay gỗ" },
+        { "file": "bo-am-tich-phong-canh-chen-cao-3.jpg", "alt": "Bộ ấm tích phong cảnh chén cao, ấm và 6 chén" },
+        { "file": "bo-am-tich-phong-canh-chen-cao-4.jpg", "alt": "Bộ ấm tích phong cảnh chén cao, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p11",
+      "ma": "SG11",
+      "slug": "bo-am-tich-phong-canh-chen-quai",
+      "ten": "Bộ ấm tích phong cảnh chén có quai",
+      "danhMuc": "am-tich",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Cùng họa tiết phong cảnh nhưng đi với chén có quai, cầm không nóng tay.",
+      "moTa": [
+        "Chén có quai tiện cho người lớn tuổi hoặc khi uống trà nóng. Họa tiết phong cảnh đồng bộ từ ấm đến chén."
+      ],
+      "boGom": ["1 ấm tích", "6 chén có quai"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Ấm tích pha trà xanh"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men vàng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-tich-phong-canh-chen-quai-1.jpg", "alt": "Bộ ấm tích phong cảnh chén có quai, ấm và chén có quai" },
+        { "file": "bo-am-tich-phong-canh-chen-quai-2.jpg", "alt": "Bộ ấm tích phong cảnh chén có quai, nhìn gần" },
+        { "file": "bo-am-tich-phong-canh-chen-quai-3.jpg", "alt": "Bộ ấm tích phong cảnh chén có quai, nhìn từ trên" },
+        { "file": "bo-am-tich-phong-canh-chen-quai-4.jpg", "alt": "Bộ ấm tích phong cảnh chén có quai, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p8",
+      "ma": "SG08",
+      "slug": "bo-am-tich-phong-canh-khay-tron",
+      "ten": "Bộ ấm tích phong cảnh kèm khay tròn",
+      "danhMuc": "am-tich",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 1350000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Ấm tích, chén và khay tròn gốm cùng họa tiết. Xếp gọn trên một khay, dễ bưng và dễ cất.",
+      "moTa": [
+        "Khay tròn bằng gốm cùng men với ấm chén, vừa làm khay bưng vừa hứng nước trà rơi.",
+        "Hợp bàn nhỏ hoặc văn phòng, nơi cần gọn gàng."
+      ],
+      "boGom": ["1 ấm tích", "6 chén", "1 khay tròn gốm"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Ấm tích pha trà xanh"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men vàng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-tich-phong-canh-khay-tron-1.jpg", "alt": "Bộ ấm tích phong cảnh kèm khay tròn, ấm và chén xếp trên khay tròn" },
+        { "file": "bo-am-tich-phong-canh-khay-tron-2.jpg", "alt": "Bộ ấm tích phong cảnh kèm khay tròn, chén xếp trên khay" },
+        { "file": "bo-am-tich-phong-canh-khay-tron-3.jpg", "alt": "Bộ ấm tích phong cảnh kèm khay tròn, nhìn chính diện" },
+        { "file": "bo-am-tich-phong-canh-khay-tron-4.jpg", "alt": "Bộ ấm tích phong cảnh kèm khay tròn, trên bàn gỗ" }
+      ]
+    },
+    {
+      "id": "p12",
+      "ma": "SG12",
+      "slug": "bo-am-tich-truc-lam-that-hien-xanh-lam",
+      "ten": "Bộ ấm tích Trúc lâm thất hiền xanh lam",
+      "danhMuc": "am-tich",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Ấm tích men trắng với tích Trúc lâm thất hiền màu xanh lam đậm, chén có mặt chữ và mặt tranh.",
+      "moTa": [
+        "Tích Trúc lâm thất hiền kể về bảy vị hiền sĩ ngao du trong rừng trúc, một đề tài quen thuộc trên gốm cổ.",
+        "Mỗi chén có một mặt là tranh, một mặt là chữ."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Ấm tích pha trà xanh"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men trắng, họa tiết xanh lam đậm"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-tich-truc-lam-that-hien-xanh-lam-1.jpg", "alt": "Bộ ấm tích Trúc lâm thất hiền xanh lam, ấm và 6 chén" },
+        { "file": "bo-am-tich-truc-lam-that-hien-xanh-lam-2.jpg", "alt": "Bộ ấm tích Trúc lâm thất hiền xanh lam, kèm đĩa lót" },
+        { "file": "bo-am-tich-truc-lam-that-hien-xanh-lam-3.jpg", "alt": "Bộ ấm tích Trúc lâm thất hiền xanh lam, trọn bộ" },
+        { "file": "bo-am-tich-truc-lam-that-hien-xanh-lam-4.jpg", "alt": "Bộ ấm tích Trúc lâm thất hiền xanh lam, chén mặt chữ và mặt tranh" }
+      ]
+    },
+    {
+      "id": "p2",
+      "ma": "SG02",
+      "slug": "bo-am-chen-men-hoa-bien-xanh",
+      "ten": "Bộ ấm chén men hỏa biến xanh",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Men hỏa biến",
+      "giaTu": 1450000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Men xanh lam sâu điểm đốm sáng, lòng chén tỏa vân như cánh hoa. Đĩa lót dáng vuông.",
+      "moTa": [
+        "Men hỏa biến đổi màu trong lửa lò nên mỗi chiếc có vân và sắc độ riêng, không bộ nào giống hệt bộ nào.",
+        "Lòng chén có vân tỏa từ tâm, đẹp nhất khi rót trà."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót vuông"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Màu men", "Men hỏa biến xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-men-hoa-bien-xanh-1.jpg", "alt": "Bộ ấm chén men hỏa biến xanh, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-men-hoa-bien-xanh-2.jpg", "alt": "Bộ ấm chén men hỏa biến xanh, bày trên khay gỗ" },
+        { "file": "bo-am-chen-men-hoa-bien-xanh-3.jpg", "alt": "Bộ ấm chén men hỏa biến xanh, cận cảnh lòng chén" },
+        { "file": "bo-am-chen-men-hoa-bien-xanh-4.jpg", "alt": "Bộ ấm chén men hỏa biến xanh, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p3",
+      "ma": "SG03",
+      "slug": "bo-am-chen-hoa-dao-do",
+      "ten": "Bộ ấm chén hoa đào đỏ",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Hoa đào",
+      "giaTu": 950000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Hoa đào đỏ trên nền men ngà, viền xanh lá dịu mắt. Rất hợp bàn trà ngày Tết.",
+      "moTa": [
+        "Cành đào đỏ và lá xanh phủ thân ấm, chén và cả lòng đĩa lót.",
+        "Màu sắc tươi vui, hợp bày Tết hoặc làm quà mừng."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Hoa đào"],
+        ["Màu men", "Men ngà viền xanh, hoa đỏ"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-hoa-dao-do-1.jpg", "alt": "Bộ ấm chén hoa đào đỏ, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-hoa-dao-do-2.jpg", "alt": "Bộ ấm chén hoa đào đỏ, bên chậu cây nhỏ" },
+        { "file": "bo-am-chen-hoa-dao-do-3.jpg", "alt": "Bộ ấm chén hoa đào đỏ, cầm tay ấm" },
+        { "file": "bo-am-chen-hoa-dao-do-4.jpg", "alt": "Bộ ấm chén hoa đào đỏ, lòng đĩa lót" },
+        { "file": "bo-am-chen-hoa-dao-do-5.jpg", "alt": "Bộ ấm chén hoa đào đỏ, cầm tay chén" },
+        { "file": "bo-am-chen-hoa-dao-do-6.jpg", "alt": "Bộ ấm chén hoa đào đỏ, nhìn từ trên" },
+        { "file": "bo-am-chen-hoa-dao-do-7.jpg", "alt": "Bộ ấm chén hoa đào đỏ, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p13",
+      "ma": "SG13",
+      "slug": "bo-am-chen-de-am-vuong",
+      "ten": "Bộ ấm chén dê ấm vuông",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Dê và hoa mai",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Ấm dáng vuông có quai xách, vẽ dê mẹ và dê con. Đĩa lót vuông đồng bộ.",
+      "moTa": [
+        "Dáng ấm vuông khác lạ, hình dê mẹ con ở mặt ấm, cành mai trên chén và đĩa.",
+        "Điểm nhấn riêng cho người thích đồ trà không đại trà."
+      ],
+      "boGom": ["1 ấm vuông", "6 chén", "Đĩa lót vuông"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Dê và hoa mai"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-de-am-vuong-1.jpg", "alt": "Bộ ấm chén dê ấm vuông, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-de-am-vuong-2.jpg", "alt": "Bộ ấm chén dê ấm vuông, ấm trên đế gỗ" },
+        { "file": "bo-am-chen-de-am-vuong-3.jpg", "alt": "Bộ ấm chén dê ấm vuông, cầm tay ấm" },
+        { "file": "bo-am-chen-de-am-vuong-4.jpg", "alt": "Bộ ấm chén dê ấm vuông, ấm và chồng đĩa" }
+      ]
+    },
+    {
+      "id": "p14",
+      "ma": "SG14",
+      "slug": "bo-am-chen-de-am-tron",
+      "ten": "Bộ ấm chén dê ấm tròn",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Dê và hoa mai",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Ấm tròn dáng thấp vẽ dê và hoa mai, đáy ấm có dấu lò.",
+      "moTa": [
+        "Một mặt ấm là đôi dê, mặt kia là cành mai. Núm nắp tạo hình cành cây.",
+        "Dáng thấp, miệng rộng, dễ cho trà và dễ rửa."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Dê và hoa mai"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-de-am-tron-1.jpg", "alt": "Bộ ấm chén dê ấm tròn, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-de-am-tron-2.jpg", "alt": "Bộ ấm chén dê ấm tròn, mặt ấm vẽ dê" },
+        { "file": "bo-am-chen-de-am-tron-3.jpg", "alt": "Bộ ấm chén dê ấm tròn, mặt ấm vẽ hoa mai" },
+        { "file": "bo-am-chen-de-am-tron-4.jpg", "alt": "Bộ ấm chén dê ấm tròn, dấu lò dưới đáy ấm" },
+        { "file": "bo-am-chen-de-am-tron-5.jpg", "alt": "Bộ ấm chén dê ấm tròn, ấm và chồng chén" },
+        { "file": "bo-am-chen-de-am-tron-6.jpg", "alt": "Bộ ấm chén dê ấm tròn, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p6",
+      "ma": "SG06",
+      "slug": "bo-am-chen-truc-lam-that-hien-quai-cao",
+      "ten": "Bộ ấm chén Trúc lâm thất hiền quai cao",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 1050000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Ấm quai cao uốn cong, vẽ bảy vị hiền sĩ trong rừng trúc. Có thể lấy thêm phụ kiện đồng bộ.",
+      "moTa": [
+        "Quai cao giúp nhấc ấm nhẹ tay và không chạm vào thân ấm nóng.",
+        "Muốn trọn bàn trà, bạn có thể lấy thêm hũ trà, chuyên trà, ống tăm cùng họa tiết."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men vàng ngà, họa tiết đen lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-truc-lam-that-hien-quai-cao-1.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền quai cao, ấm quai cao và 6 chén" },
+        { "file": "bo-am-chen-truc-lam-that-hien-quai-cao-2.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền quai cao, bày cùng phụ kiện đồng bộ" }
+      ]
+    },
+    {
+      "id": "p15",
+      "ma": "SG15",
+      "slug": "bo-am-chen-truc-lam-that-hien-am-tron",
+      "ten": "Bộ ấm chén Trúc lâm thất hiền ấm tròn",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Ấm tròn dáng thấp cổ điển, tích Trúc lâm thất hiền phủ kín lòng đĩa.",
+      "moTa": [
+        "Tranh hiện rõ nhất ở lòng đĩa lót: các vị hiền sĩ ngồi đàm đạo giữa rừng trúc.",
+        "Viền nâu quanh miệng chén và đĩa tạo vẻ cổ kính."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men vàng ngà, họa tiết đen lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-truc-lam-that-hien-am-tron-1.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền ấm tròn, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-truc-lam-that-hien-am-tron-2.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền ấm tròn, lòng đĩa lót" },
+        { "file": "bo-am-chen-truc-lam-that-hien-am-tron-3.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền ấm tròn, cầm tay chén" }
+      ]
+    },
+    {
+      "id": "p17",
+      "ma": "SG17",
+      "slug": "bo-am-chen-truc-lam-that-hien-dia-vuong",
+      "ten": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Ấm dáng cao thon, đi với đĩa lót vuông vát góc.",
+      "moTa": [
+        "Đĩa vuông xếp sát nhau gọn trên khay. Ấm dáng cao, vòi ngắn, tay cầm chắc."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót vuông"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men vàng ngà, họa tiết đen lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-truc-lam-that-hien-dia-vuong-1.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-truc-lam-that-hien-dia-vuong-2.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông, cầm tay ấm" },
+        { "file": "bo-am-chen-truc-lam-that-hien-dia-vuong-3.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông, lòng đĩa vuông" },
+        { "file": "bo-am-chen-truc-lam-that-hien-dia-vuong-4.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông, cầm tay chén" },
+        { "file": "bo-am-chen-truc-lam-that-hien-dia-vuong-5.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông, lòng chén" },
+        { "file": "bo-am-chen-truc-lam-that-hien-dia-vuong-6.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền đĩa vuông, bên chậu cây" }
+      ]
+    },
+    {
+      "id": "p7",
+      "ma": "SG07",
+      "slug": "bo-am-chen-truc-lam-that-hien-xanh-lam",
+      "ten": "Bộ ấm chén Trúc lâm thất hiền xanh lam",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 1850000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Màu xanh lam nổi trên nền men sáng, viền nâu, dáng ấm bầu cổ điển.",
+      "moTa": [
+        "Sắc lam rõ và sáng hơn bản đen lam, nổi bật trên bàn gỗ sẫm hoặc mặt đá."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-truc-lam-that-hien-xanh-lam-1.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền xanh lam, trên bàn đá đen" },
+        { "file": "bo-am-chen-truc-lam-that-hien-xanh-lam-2.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền xanh lam, rót trà ra chén" },
+        { "file": "bo-am-chen-truc-lam-that-hien-xanh-lam-3.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền xanh lam, nhìn từ trên" },
+        { "file": "bo-am-chen-truc-lam-that-hien-xanh-lam-4.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền xanh lam, trên bàn gỗ" },
+        { "file": "bo-am-chen-truc-lam-that-hien-xanh-lam-5.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền xanh lam, nhìn ngang" }
+      ]
+    },
+    {
+      "id": "p18",
+      "ma": "SG18",
+      "slug": "bo-am-chen-son-thuy",
+      "ten": "Bộ ấm chén sơn thủy",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Cảnh núi sông và cây tùng trên nền men ngà, núm nắp hình cành cây buộc dây.",
+      "moTa": [
+        "Nét núi và tán tùng chạy quanh ấm, chén và lòng đĩa lót.",
+        "Nắp ấm có dây buộc vào quai, tránh rơi nắp khi rót."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-son-thuy-1.jpg", "alt": "Bộ ấm chén sơn thủy, trọn bộ khi rót trà" },
+        { "file": "bo-am-chen-son-thuy-2.jpg", "alt": "Bộ ấm chén sơn thủy, nhìn ngang" },
+        { "file": "bo-am-chen-son-thuy-3.jpg", "alt": "Bộ ấm chén sơn thủy, cầm tay ấm" },
+        { "file": "bo-am-chen-son-thuy-4.jpg", "alt": "Bộ ấm chén sơn thủy, lòng đĩa lót" },
+        { "file": "bo-am-chen-son-thuy-5.jpg", "alt": "Bộ ấm chén sơn thủy, chén trên đĩa lót" },
+        { "file": "bo-am-chen-son-thuy-6.jpg", "alt": "Bộ ấm chén sơn thủy, lòng chén" },
+        { "file": "bo-am-chen-son-thuy-7.jpg", "alt": "Bộ ấm chén sơn thủy, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p5",
+      "ma": "SG05",
+      "slug": "bo-am-chen-phong-canh-lang-que",
+      "ten": "Bộ ấm chén phong cảnh làng quê",
+      "danhMuc": "bo-am-chen",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 850000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Núi, cây cổ thụ và nhịp cầu cong trên men ngà viền nâu. Có nhiều dáng ấm để chọn.",
+      "moTa": [
+        "Cảnh cầu, cây và núi hiện đủ trên lòng đĩa lót và quanh thân ấm.",
+        "Bạn có thể chọn dáng ấm mình thích, chén và đĩa giữ nguyên họa tiết."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót"],
+      "luaChon": [
+        { "ten": "Dáng ấm", "giaTri": [{ "ten": "Ấm vuông vai", "anh": 1 }, { "ten": "Ấm tròn", "anh": 2 }, { "ten": "Ấm quai xách", "anh": 3 }] }
+      ],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-phong-canh-lang-que-1.jpg", "alt": "Bộ ấm chén phong cảnh làng quê, ấm dáng vuông vai" },
+        { "file": "bo-am-chen-phong-canh-lang-que-2.jpg", "alt": "Bộ ấm chén phong cảnh làng quê, ấm dáng tròn" },
+        { "file": "bo-am-chen-phong-canh-lang-que-3.jpg", "alt": "Bộ ấm chén phong cảnh làng quê, ấm quai xách" },
+        { "file": "bo-am-chen-phong-canh-lang-que-4.jpg", "alt": "Bộ ấm chén phong cảnh làng quê, trọn bộ ấm chén" },
+        { "file": "bo-am-chen-phong-canh-lang-que-5.jpg", "alt": "Bộ ấm chén phong cảnh làng quê, lòng đĩa lót" },
+        { "file": "bo-am-chen-phong-canh-lang-que-6.jpg", "alt": "Bộ ấm chén phong cảnh làng quê, cầm tay chén" }
+      ]
+    },
+    {
+      "id": "p4",
+      "ma": "SG04",
+      "slug": "bo-am-chen-hoa-sen-day-kem-hu-tra",
+      "ten": "Bộ ấm chén hoa sen dây kèm hũ trà",
+      "danhMuc": "am-chen-kem-hu-tra",
+      "hoaTiet": "Hoa sen",
+      "giaTu": 1150000,
+      "giaTam": true,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Hoa sen dây xanh lam phủ kín ấm, chén, đĩa và hũ trà nắp vàng.",
+      "moTa": [
+        "Họa tiết hoa dây uốn lượn liền mạch từ ấm sang hũ trà, đồng bộ cả bàn.",
+        "Có hai kiểu hũ trà: hũ tròn và hũ trụ. Bạn cũng có thể lấy riêng bộ ấm chén."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót", "1 hũ trà"],
+      "luaChon": [
+        { "ten": "Kiểu hũ trà", "giaTri": [{ "ten": "Hũ tròn", "anh": 1 }, { "ten": "Hũ trụ", "anh": 2 }, { "ten": "Không kèm hũ", "anh": 3 }] }
+      ],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén kèm hũ trà"],
+        ["Họa tiết", "Hoa sen"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-1.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, bộ kèm hũ tròn" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-2.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, bộ kèm hũ trụ" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-3.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, bộ không kèm hũ" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-4.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, cận cảnh ấm và hũ" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-5.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, cầm tay hũ trà" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-6.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, lòng đĩa lót" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-7.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, cầm tay chén" },
+        { "file": "bo-am-chen-hoa-sen-day-kem-hu-tra-8.jpg", "alt": "Bộ ấm chén hoa sen dây kèm hũ trà, nhìn từ trên" }
+      ]
+    },
+    {
+      "id": "p19",
+      "ma": "SG19",
+      "slug": "bo-am-chen-canh-sen-kem-hu-tra",
+      "ten": "Bộ ấm chén cành sen kèm hũ trà",
+      "danhMuc": "am-chen-kem-hu-tra",
+      "hoaTiet": "Hoa sen",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Cành sen thưa nét, nhiều khoảng trống, vẻ đẹp nhẹ nhàng. Hũ trà nắp vàng đồng bộ.",
+      "moTa": [
+        "Họa tiết tối giản, hợp bàn trà hiện đại.",
+        "Có hai kiểu hũ trà: hũ tròn và hũ trụ."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót", "1 hũ trà"],
+      "luaChon": [
+        { "ten": "Kiểu hũ trà", "giaTri": [{ "ten": "Hũ tròn", "anh": 1 }, { "ten": "Hũ trụ", "anh": 2 }] }
+      ],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén kèm hũ trà"],
+        ["Họa tiết", "Hoa sen"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-canh-sen-kem-hu-tra-1.jpg", "alt": "Bộ ấm chén cành sen kèm hũ trà, bộ kèm hũ tròn" },
+        { "file": "bo-am-chen-canh-sen-kem-hu-tra-2.jpg", "alt": "Bộ ấm chén cành sen kèm hũ trà, bộ kèm hũ trụ" },
+        { "file": "bo-am-chen-canh-sen-kem-hu-tra-3.jpg", "alt": "Bộ ấm chén cành sen kèm hũ trà, ấm và chén xếp chồng" },
+        { "file": "bo-am-chen-canh-sen-kem-hu-tra-4.jpg", "alt": "Bộ ấm chén cành sen kèm hũ trà, trên khay gỗ" }
+      ]
+    },
+    {
+      "id": "p20",
+      "ma": "SG20",
+      "slug": "bo-am-chen-phong-canh-kem-hu-tra",
+      "ten": "Bộ ấm chén phong cảnh kèm hũ trà",
+      "danhMuc": "am-chen-kem-hu-tra",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Bộ phong cảnh làng quê đi cùng hũ trà tròn, tranh chạy liền quanh thân hũ.",
+      "moTa": [
+        "Xoay hũ trà bạn sẽ thấy cả bức tranh núi, cây và nhịp cầu nối tiếp nhau.",
+        "Nắp hũ màu vàng, đậy kín, tiện giữ trà khô trên bàn."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót", "1 hũ trà"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén kèm hũ trà"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men trắng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-phong-canh-kem-hu-tra-1.jpg", "alt": "Bộ ấm chén phong cảnh kèm hũ trà, trọn bộ nhìn từ trên" },
+        { "file": "bo-am-chen-phong-canh-kem-hu-tra-2.jpg", "alt": "Bộ ấm chén phong cảnh kèm hũ trà, trọn bộ nhìn ngang" },
+        { "file": "bo-am-chen-phong-canh-kem-hu-tra-3.jpg", "alt": "Bộ ấm chén phong cảnh kèm hũ trà, hũ trà, mặt thứ nhất" },
+        { "file": "bo-am-chen-phong-canh-kem-hu-tra-4.jpg", "alt": "Bộ ấm chén phong cảnh kèm hũ trà, hũ trà, mặt thứ hai" },
+        { "file": "bo-am-chen-phong-canh-kem-hu-tra-5.jpg", "alt": "Bộ ấm chén phong cảnh kèm hũ trà, hũ trà, mặt thứ ba" },
+        { "file": "bo-am-chen-phong-canh-kem-hu-tra-6.jpg", "alt": "Bộ ấm chén phong cảnh kèm hũ trà, bên chậu cây" }
+      ]
+    },
+    {
+      "id": "p21",
+      "ma": "SG21",
+      "slug": "bo-am-chen-truc-lam-that-hien-kem-hu-tra",
+      "ten": "Bộ ấm chén Trúc lâm thất hiền kèm hũ trà",
+      "danhMuc": "am-chen-kem-hu-tra",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Bộ ấm cao đĩa vuông kèm hũ trà nắp vàng cùng tích Trúc lâm thất hiền.",
+      "moTa": [
+        "Đĩa vuông và hũ trà xếp gọn trên khay, dễ bày và dễ tặng."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót vuông", "1 hũ trà"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ ấm chén kèm hũ trà"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men vàng ngà, họa tiết đen lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-am-chen-truc-lam-that-hien-kem-hu-tra-1.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền kèm hũ trà, trọn bộ kèm hũ trà" },
+        { "file": "bo-am-chen-truc-lam-that-hien-kem-hu-tra-2.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền kèm hũ trà, nhìn ngang" },
+        { "file": "bo-am-chen-truc-lam-that-hien-kem-hu-tra-3.jpg", "alt": "Bộ ấm chén Trúc lâm thất hiền kèm hũ trà, trên bàn gỗ" }
+      ]
+    },
+    {
+      "id": "p22",
+      "ma": "SG22",
+      "slug": "bo-tra-hoa-bien-xanh-du-phu-kien",
+      "ten": "Bộ trà hỏa biến xanh đủ phụ kiện",
+      "danhMuc": "bo-tra-du-phu-kien",
+      "hoaTiet": "Men hỏa biến",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Trọn bàn trà men hỏa biến xanh: ấm chén, chuyên trà, hũ trà, ống tăm và gạt tàn.",
+      "moTa": [
+        "Tất cả cùng một màu men xanh sâu, bày lên là đủ bàn tiếp khách.",
+        "Hũ trà có loại nắp vàng hoặc nắp gốm cùng màu."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót vuông", "1 chuyên trà", "1 hũ trà", "1 ống tăm", "1 gạt tàn"],
+      "luaChon": [
+        { "ten": "Hũ trà", "giaTri": [{ "ten": "Nắp vàng", "anh": 1 }, { "ten": "Nắp gốm", "anh": 2 }] }
+      ],
+      "thongSo": [
+        ["Loại", "Bộ trà đủ phụ kiện"],
+        ["Màu men", "Men hỏa biến xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-tra-hoa-bien-xanh-du-phu-kien-1.jpg", "alt": "Bộ trà hỏa biến xanh đủ phụ kiện, trọn bộ, hũ trà nắp vàng" },
+        { "file": "bo-tra-hoa-bien-xanh-du-phu-kien-2.jpg", "alt": "Bộ trà hỏa biến xanh đủ phụ kiện, trọn bộ, hũ trà nắp gốm" },
+        { "file": "bo-tra-hoa-bien-xanh-du-phu-kien-3.jpg", "alt": "Bộ trà hỏa biến xanh đủ phụ kiện, ấm, chén và hũ trà" },
+        { "file": "bo-tra-hoa-bien-xanh-du-phu-kien-4.jpg", "alt": "Bộ trà hỏa biến xanh đủ phụ kiện, trên bàn trà gỗ" }
+      ]
+    },
+    {
+      "id": "p23",
+      "ma": "SG23",
+      "slug": "bo-tra-phong-canh-kem-dieu-bat",
+      "ten": "Bộ trà phong cảnh kèm điếu bát",
+      "danhMuc": "bo-tra-du-phu-kien",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Ấm tích, chén, hũ trà, gạt tàn và điếu bát cùng họa tiết phong cảnh trên men vàng ngà.",
+      "moTa": [
+        "Bộ bàn trà đậm chất truyền thống Bắc Bộ, có điếu bát đi cùng.",
+        "Họa tiết núi và cây đồng bộ trên từng món."
+      ],
+      "boGom": ["1 ấm tích", "Chén và đĩa lót", "1 điếu bát", "1 hũ trà", "1 ống tăm", "1 gạt tàn"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ trà đủ phụ kiện"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men vàng ngà, họa tiết xanh lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-tra-phong-canh-kem-dieu-bat-1.jpg", "alt": "Bộ trà phong cảnh kèm điếu bát, trọn bộ trên khay gỗ" },
+        { "file": "bo-tra-phong-canh-kem-dieu-bat-2.jpg", "alt": "Bộ trà phong cảnh kèm điếu bát, bộ với chén có quai" },
+        { "file": "bo-tra-phong-canh-kem-dieu-bat-3.jpg", "alt": "Bộ trà phong cảnh kèm điếu bát, bộ với chén thấp" },
+        { "file": "bo-tra-phong-canh-kem-dieu-bat-4.jpg", "alt": "Bộ trà phong cảnh kèm điếu bát, bên cây bonsai" }
+      ]
+    },
+    {
+      "id": "p24",
+      "ma": "SG24",
+      "slug": "bo-tra-phong-canh-vien-vang-kem-dieu-bat",
+      "ten": "Bộ trà phong cảnh viền vàng kèm điếu bát",
+      "danhMuc": "bo-tra-du-phu-kien",
+      "hoaTiet": "Phong cảnh",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Phiên bản viền vàng của bộ phong cảnh: điếu bát, ấm, hũ trà và chén đều có viền trang trí nổi.",
+      "moTa": [
+        "Viền vàng chạm hoa văn quanh miệng điếu, nắp ấm và hũ, sang trọng khi tiếp khách hoặc làm quà biếu."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót", "1 điếu bát", "1 chuyên trà", "1 hũ trà", "1 ống tăm", "1 hộp có nắp"],
+      "luaChon": [],
+      "thongSo": [
+        ["Loại", "Bộ trà đủ phụ kiện"],
+        ["Họa tiết", "Phong cảnh"],
+        ["Màu men", "Men vàng ngà, viền trang trí màu vàng"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-tra-phong-canh-vien-vang-kem-dieu-bat-1.jpg", "alt": "Bộ trà phong cảnh viền vàng kèm điếu bát, trọn bộ viền vàng" },
+        { "file": "bo-tra-phong-canh-vien-vang-kem-dieu-bat-2.jpg", "alt": "Bộ trà phong cảnh viền vàng kèm điếu bát, bộ với hũ trà nắp vàng" },
+        { "file": "bo-tra-phong-canh-vien-vang-kem-dieu-bat-3.jpg", "alt": "Bộ trà phong cảnh viền vàng kèm điếu bát, ấm chén và phụ kiện" },
+        { "file": "bo-tra-phong-canh-vien-vang-kem-dieu-bat-4.jpg", "alt": "Bộ trà phong cảnh viền vàng kèm điếu bát, nhìn gần" }
+      ]
+    },
+    {
+      "id": "p16",
+      "ma": "SG16",
+      "slug": "bo-tra-truc-lam-that-hien-du-phu-kien",
+      "ten": "Bộ trà Trúc lâm thất hiền đủ phụ kiện",
+      "danhMuc": "bo-tra-du-phu-kien",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": true,
+      "conHang": true,
+      "moTaNgan": "Trọn bộ Trúc lâm thất hiền: ấm chén, chuyên trà, hũ trà, ống tăm và gạt tàn.",
+      "moTa": [
+        "Bảy vị hiền sĩ xuất hiện trên từng món, từ ấm đến gạt tàn.",
+        "Có hai kiểu: ấm quai cao với đĩa tròn, hoặc ấm cao với đĩa vuông."
+      ],
+      "boGom": ["1 ấm", "6 chén", "6 đĩa lót", "1 chuyên trà", "1 hũ trà", "1 ống tăm", "Hộp có nắp hoặc gạt tàn"],
+      "luaChon": [
+        { "ten": "Kiểu bộ", "giaTri": [{ "ten": "Ấm quai cao, đĩa tròn", "anh": 1 }, { "ten": "Ấm cao, đĩa vuông", "anh": 2 }] }
+      ],
+      "thongSo": [
+        ["Loại", "Bộ trà đủ phụ kiện"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men vàng ngà, họa tiết đen lam"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-tra-truc-lam-that-hien-du-phu-kien-1.jpg", "alt": "Bộ trà Trúc lâm thất hiền đủ phụ kiện, bộ ấm quai cao, đĩa tròn" },
+        { "file": "bo-tra-truc-lam-that-hien-du-phu-kien-2.jpg", "alt": "Bộ trà Trúc lâm thất hiền đủ phụ kiện, bộ ấm cao, đĩa vuông" },
+        { "file": "bo-tra-truc-lam-that-hien-du-phu-kien-3.jpg", "alt": "Bộ trà Trúc lâm thất hiền đủ phụ kiện, kèm gạt tàn" },
+        { "file": "bo-tra-truc-lam-that-hien-du-phu-kien-4.jpg", "alt": "Bộ trà Trúc lâm thất hiền đủ phụ kiện, bên cây cảnh" }
+      ]
+    },
+    {
+      "id": "p25",
+      "ma": "SG25",
+      "slug": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang",
+      "ten": "Bộ trà Trúc lâm thất hiền đĩa tròn, hũ nắp vàng",
+      "danhMuc": "bo-tra-du-phu-kien",
+      "hoaTiet": "Trúc lâm thất hiền",
+      "giaTu": 0,
+      "giaTam": false,
+      "noiBat": false,
+      "conHang": true,
+      "moTaNgan": "Bộ trà Trúc lâm thất hiền đĩa lót tròn, kèm hũ trà nắp vàng, chuyên trà, ống tăm và gạt tàn. Có 4 kiểu ấm để chọn.",
+      "moTa": [
+        "Tích Trúc lâm thất hiền kể về bảy vị hiền sĩ ngao du trong rừng trúc. Tranh màu đen lam hiện rõ trên nền men ngà, miệng chén và đĩa viền vàng nâu.",
+        "Bạn chọn được một trong bốn kiểu ấm: ấm dáng thấp núm chạc, ấm quai tròn, ấm nhỏ quai xách hoặc ấm dẹt quai xách. Chén, đĩa và phụ kiện đồng bộ họa tiết."
+      ],
+      "boGom": ["1 ấm kèm đĩa lót", "6 chén", "6 đĩa lót tròn", "1 chuyên trà", "1 hũ trà nắp vàng", "1 ống tăm", "1 gạt tàn"],
+      "luaChon": [
+        { "ten": "Kiểu ấm", "giaTri": [{ "ten": "Ấm núm chạc", "anh": 1 }, { "ten": "Ấm quai tròn", "anh": 2 }, { "ten": "Ấm nhỏ quai xách", "anh": 3 }, { "ten": "Ấm dẹt quai xách", "anh": 4 }] }
+      ],
+      "thongSo": [
+        ["Loại", "Bộ trà đủ phụ kiện"],
+        ["Họa tiết", "Trúc lâm thất hiền"],
+        ["Màu men", "Men ngà, họa tiết đen lam, viền vàng nâu"],
+        ["Dung tích ấm", ""],
+        ["Kích thước", ""],
+        ["Chất liệu", "Gốm sứ Bát Tràng"],
+        ["Xuất xứ", "Làng cổ Bát Tràng, Gia Lâm, Hà Nội"]
+      ],
+      "anh": [
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-1.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm núm chạc, hũ trà nắp vàng, bày trong nhà gỗ gụ" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-2.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm quai tròn, kèm chuyên trà và gạt tàn" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-3.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm nhỏ quai xách, bên bonsai và tranh thủy mặc" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-4.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm dẹt quai xách, trọn bộ trên khay gỗ" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-5.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm núm chạc, nhìn ngang" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-6.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm quai tròn, nhìn ngang" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-7.jpg", "alt": "Bộ trà Trúc lâm thất hiền ấm dẹt quai xách, nhìn nghiêng khay trà" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-8.jpg", "alt": "Ấm dẹt quai xách và 6 chén đĩa tròn Trúc lâm thất hiền, nhìn từ trên" },
+        { "file": "bo-tra-truc-lam-that-hien-dia-tron-hu-nap-vang-9.jpg", "alt": "Ấm dẹt quai xách và 6 chén đĩa tròn Trúc lâm thất hiền, nhìn ngang" }
+      ]
+    }
+  ]
+}
