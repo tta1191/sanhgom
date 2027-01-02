@@ -795,20 +795,28 @@ a[href^="tel:"] { white-space: nowrap; }
   .foot-brand { flex: none; flex-direction: row; align-items: center; width: auto; height: auto; gap: 20px; padding: 24px 38px; margin-right: 20%; }
 }
 
-/* ===== Lien he: so dien thoai noi bat ===== */
+/* ===== Liên hệ: hai số điện thoại là hai mẩu giấy xé dán băng dính ===== */
 .contact { align-items: center; }
-.lh-goi { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
-.lh-so { display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px; border: 2px solid var(--seal); border-radius: 14px; color: var(--seal); text-decoration: none; font-weight: 600; font-size: 1.5rem; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; transition: background .2s, color .2s; }
-.lh-so svg { flex: none; width: 1.05em; height: 1.05em; }
-.lh-so:hover { background: rgba(164, 32, 36, .1); }
-.lh-chinh { padding: 15px 28px; background: var(--seal); color: #fff; font-size: clamp(1.8rem, 2.5vw, 2.3rem); box-shadow: 0 8px 16px rgba(90, 20, 10, .28); }
-.lh-chinh:hover { background: var(--seal-dark); color: #fff; }
 .contact address { grid-column: 1 / -1; }
+.contact { column-gap: 40px; }
+.contact h2 { white-space: nowrap; }
+.lh-goi { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 18px; padding: 10px 0 6px; }
+.lh-so { position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: 12px; padding: 30px 30px 26px 28px; color: #fff; text-decoration: none; font-weight: 600; font-size: clamp(1.5rem, 2vw, 1.85rem); line-height: 1.15; white-space: nowrap; font-variant-numeric: tabular-nums; filter: drop-shadow(0 7px 7px rgba(60, 35, 10, .34)); transform: rotate(-2deg); transition: transform .25s; }
+.lh-so::before, .lh-so::after { content: ""; position: absolute; inset: 0; z-index: -1; }
+.lh-so::before { background: #f3cdb9; -webkit-mask: url(/assets/nen/manh-chan-b.svg) 0 0 / 100% 100%; mask: url(/assets/nen/manh-chan-b.svg) 0 0 / 100% 100%; }
+.lh-so::after { background: linear-gradient(rgba(164, 32, 36, .93), rgba(150, 24, 29, .95)), url(/assets/nen/giay.jpg) 0 0 / 420px; -webkit-mask: url(/assets/nen/manh-chan.svg) 0 0 / 100% 100%; mask: url(/assets/nen/manh-chan.svg) 0 0 / 100% 100%; }
+.lh-xanh { transform: rotate(1.6deg); }
+.lh-xanh::before { background: #d9d6b0; transform: scaleX(-1); }
+.lh-xanh::after { background: url(/assets/nen/xanh.jpg) 0 0 / 520px; transform: scaleX(-1); }
+.lh-so svg { flex: none; width: 1.05em; height: 1.05em; }
+.lh-so em { display: block; margin-bottom: 1px; font: italic 500 1.25rem/1.1 var(--serif); color: #f8d98f; }
+.lh-so span::before { content: ""; position: absolute; z-index: 1; left: 50%; top: -7px; width: 84px; height: 24px; margin-left: -42px; background: rgba(238, 196, 104, .78); box-shadow: 0 1px 2px rgba(60, 35, 10, .25); transform: rotate(-3deg); clip-path: polygon(0 0, 3% 14%, 0 28%, 3% 42%, 0 56%, 3% 70%, 0 84%, 2% 100%, 98% 100%, 100% 86%, 97% 72%, 100% 58%, 97% 44%, 100% 30%, 97% 16%, 100% 0); }
+.lh-so:hover { transform: rotate(0) translateY(-3px); }
 .copy a { color: var(--rim); font-size: 1.0625rem; font-weight: 600; white-space: nowrap; }
 @media (max-width: 860px) {
-  .lh-goi { flex-direction: column; align-items: stretch; gap: 10px; }
-  .lh-so { justify-content: center; }
-  .lh-chinh { font-size: 1.85rem; padding: 15px 12px; }
+  .lh-goi { flex-direction: column; align-items: center; gap: 12px; padding: 12px 0 4px; }
+  .lh-so { font-size: 1.7rem; padding: 30px 36px 26px; }
   .contact address { grid-template-columns: 1fr; }
   .copy a { display: inline-block; padding: 6px 0; }
 }
+@media (prefers-reduced-motion: reduce) { .lh-so { transition: none; } }
