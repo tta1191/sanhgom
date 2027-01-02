@@ -794,3 +794,21 @@ a[href^="tel:"] { white-space: nowrap; }
 @media (min-width: 861px) and (max-width: 1130px) {
   .foot-brand { flex: none; flex-direction: row; align-items: center; width: auto; height: auto; gap: 20px; padding: 24px 38px; margin-right: 20%; }
 }
+
+/* ===== Lien he: so dien thoai noi bat ===== */
+.contact { align-items: center; }
+.lh-goi { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
+.lh-so { display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px; border: 2px solid var(--seal); border-radius: 14px; color: var(--seal); text-decoration: none; font-weight: 600; font-size: 1.5rem; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; transition: background .2s, color .2s; }
+.lh-so svg { flex: none; width: 1.05em; height: 1.05em; }
+.lh-so:hover { background: rgba(164, 32, 36, .1); }
+.lh-chinh { padding: 15px 28px; background: var(--seal); color: #fff; font-size: clamp(1.8rem, 2.5vw, 2.3rem); box-shadow: 0 8px 16px rgba(90, 20, 10, .28); }
+.lh-chinh:hover { background: var(--seal-dark); color: #fff; }
+.contact address { grid-column: 1 / -1; }
+.copy a { color: var(--rim); font-size: 1.0625rem; font-weight: 600; white-space: nowrap; }
+@media (max-width: 860px) {
+  .lh-goi { flex-direction: column; align-items: stretch; gap: 10px; }
+  .lh-so { justify-content: center; }
+  .lh-chinh { font-size: 1.85rem; padding: 15px 12px; }
+  .contact address { grid-template-columns: 1fr; }
+  .copy a { display: inline-block; padding: 6px 0; }
+}
