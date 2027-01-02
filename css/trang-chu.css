@@ -228,6 +228,7 @@
 .tet-chu { align-self: center; padding: 34px 100px 92px 34px; max-width: 620px; }
 .tet h2 { margin: 0 0 14px; font-size: clamp(2.6rem, 4.2vw, 4rem); font-weight: 500; line-height: 1; text-wrap: balance; }
 .tet-chu p { margin: 0 0 14px; max-width: 420px; font-size: 1.0625rem; line-height: 1.6; }
+.tet .tet-chuc { max-width: none; margin-bottom: 10px; font: italic 400 1.5rem/1.25 var(--serif); color: #f3cf8e; }
 .tet .tet-gia { margin-bottom: 20px; }
 .tet-gia strong { margin-right: 4px; font: 600 2.3rem/1 var(--serif); color: #f8c65c; }
 .tet-nut { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
