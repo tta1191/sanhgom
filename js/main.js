@@ -113,7 +113,7 @@
         <button class="remove" type="button" data-act="rm">Xóa</button>`;
       $('h3 a', li).textContent = p.n;
       $('.cart-opt', li).textContent = [p.m && 'Mã ' + p.m, item.opt].filter(Boolean).join(' · ');
-      $('.cart-price', li).textContent = p.p ? `Giá từ ${fmt(p.p)}` : 'Liên hệ báo giá';
+      $('.cart-price', li).textContent = p.p ? `${p.d ? '' : 'Giá từ '}${fmt(p.p)}` : 'Liên hệ báo giá';
       li.addEventListener('click', e => {
         const act = e.target.closest('button')?.dataset.act;
         if (!act) return;
@@ -154,7 +154,7 @@
   const buildMessage = (items, note) => {
     const lines = items.map((i, k) => {
       const p = PRODUCTS[i.id];
-      return `${k + 1}. ${p.n}${p.m ? ` [${p.m}]` : ''}${i.opt ? `, ${i.opt}` : ''}${p.p ? ` (giá từ ${fmt(p.p)})` : ''} – SL: ${i.qty}\n   ${SITE}${p.u}`;
+      return `${k + 1}. ${p.n}${p.m ? ` [${p.m}]` : ''}${i.opt ? `, ${i.opt}` : ''}${p.p ? ` (${p.d ? 'giá' : 'giá từ'} ${fmt(p.p)})` : ''} – SL: ${i.qty}\n   ${SITE}${p.u}`;
     });
     return 'Chào Sành Gốm, tôi muốn được tư vấn các sản phẩm sau:\n' + lines.join('\n') +
       (note ? `\nGhi chú: ${note}` : '');

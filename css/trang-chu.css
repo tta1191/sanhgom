@@ -216,3 +216,32 @@
   .cat-nut { position: static; margin: 6px 0 0 16px; }
   #catNext { margin-left: 10px; }
 }
+
+/* ===== Banner Tết ===== */
+.hero:has(+ .tet) > .xe-duoi { display: none; }
+.tet { position: relative; z-index: 4; display: grid; grid-template-columns: 52% 1fr; min-height: 430px; color: var(--cream); background: linear-gradient(180deg, #7a0409, #680206 70%, #560104); }
+.tet > .xe:first-child::before { background: #e9b7a0; }
+.tet > .xe:first-child::after { background: #7a0409; }
+.tet-anh { position: relative; overflow: hidden; }
+.tet-anh img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 78%; -webkit-mask: linear-gradient(90deg, #000 72%, transparent); mask: linear-gradient(90deg, #000 72%, transparent); }
+.tet-anh::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#7a0409, rgba(122, 4, 9, 0) 90px); }
+.tet-chu { align-self: center; padding: 34px 100px 92px 34px; max-width: 620px; }
+.tet h2 { margin: 0 0 14px; font-size: clamp(2.6rem, 4.2vw, 4rem); font-weight: 500; line-height: 1; text-wrap: balance; }
+.tet-chu p { margin: 0 0 14px; max-width: 420px; font-size: 1.0625rem; line-height: 1.6; }
+.tet .tet-gia { margin-bottom: 20px; }
+.tet-gia strong { margin-right: 4px; font: 600 2.3rem/1 var(--serif); color: #f8c65c; }
+.tet-nut { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+.tet .btn-link { color: var(--cream); }
+.tet :focus-visible { outline-color: #f8c65c; }
+@media (max-width: 860px) {
+  .tet { display: block; min-height: 0; }
+  .tet-anh { height: 78vw; max-height: 520px; }
+  .tet-anh img { -webkit-mask: linear-gradient(#000 84%, transparent); mask: linear-gradient(#000 84%, transparent); object-position: 50% 100%; }
+  .tet-chu { padding: 10px 18px 66px; max-width: none; }
+}
+@media (min-width: 861px) and (max-width: 1180px) {
+  .tet { grid-template-columns: 55% 1fr; }
+  .tet-anh::after { display: none; }
+  .tet-anh img { inset: auto 0 22px 0; height: auto; -webkit-mask: linear-gradient(90deg, #000 84%, transparent), linear-gradient(transparent, #000 26%); mask: linear-gradient(90deg, #000 84%, transparent), linear-gradient(transparent, #000 26%); -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .tet-chu { padding: 30px 76px 84px 22px; }
+}
