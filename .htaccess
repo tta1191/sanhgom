@@ -18,7 +18,7 @@ RewriteRule ^ https://sanhgom.com%{REQUEST_URI} [R=301,L]
   # địa chỉ xem thử của Hostinger: không cho Google ghi nhận
   SetEnvIfNoCase Host "hostingersite\.com$" XEM_THU
   Header set X-Robots-Tag "noindex" env=XEM_THU
-  <FilesMatch "\.(jpg|png|svg|woff2)$">
+  <FilesMatch "\.(jpg|png|svg|woff2|mp4)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
   <FilesMatch "\.(css|js|html)$">

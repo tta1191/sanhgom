@@ -354,10 +354,23 @@
   if (gMain) {
     const thumbs = $$('.thumb');
     const N = thumbs.length;
+    const P = thumbs.filter(b => !b.dataset.video).length; // số ảnh, video xếp sau ảnh
+    const box = $('.gallery-main');
     let cur = 0;
     const show = i => {
       cur = (i + N) % N;
       const b = thumbs[cur];
+      // Video chỉ tải khi khách bấm xem
+      const old = $('video', box);
+      if (old) { old.pause(); old.remove(); }
+      box.classList.toggle('is-video', !!b.dataset.video);
+      if (b.dataset.video) {
+        const v = document.createElement('video');
+        Object.assign(v, { controls: true, playsInline: true, poster: b.dataset.src, src: b.dataset.video });
+        v.setAttribute('aria-label', b.dataset.cap);
+        box.prepend(v);
+        v.play().catch(() => {});
+      }
       gMain.src = b.dataset.src;
       gMain.alt = b.dataset.alt;
       $('#gCap').textContent = b.dataset.cap;
@@ -376,15 +389,17 @@
       el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
       el.addEventListener('touchend', e => {
         const dx = e.changedTouches[0].clientX - x0;
-        if (N > 1 && Math.abs(dx) > 45) go(dx < 0 ? 1 : -1);
+        if (N > 1 && e.target.tagName !== 'VIDEO' && Math.abs(dx) > 45) go(dx < 0 ? 1 : -1);
       });
     };
-    swipe($('.gallery-main'), d => show(cur + d));
+    swipe(box, d => show(cur + d));
+    const gVideo = $('#gVideo');
+    if (gVideo) gVideo.addEventListener('click', () => show(P));
 
     // Phóng to
     const lb = $('#lightbox');
     const lbShow = i => {
-      show(i);
+      show((i + P) % P);
       $('#lbImg').src = gMain.src;
       $('#lbImg').alt = gMain.alt;
       $('#lbCap').textContent = gMain.alt;
@@ -392,7 +407,7 @@
     const lbOpen = i => { lbShow(i); if (!lb.open) lb.showModal(); };
     $('#gOpen').addEventListener('click', () => lbOpen(cur));
     $$('[data-zoom]').forEach(b => b.addEventListener('click', () => lbOpen(Number(b.dataset.zoom))));
-    $$('[data-lb]').forEach(b => { b.hidden = N < 2; b.addEventListener('click', () => lbShow(cur + Number(b.dataset.lb))); });
+    $$('[data-lb]').forEach(b => { b.hidden = P < 2; b.addEventListener('click', () => lbShow(cur + Number(b.dataset.lb))); });
     $('#lbClose').addEventListener('click', () => lb.close());
     lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
     lb.addEventListener('keydown', e => {
